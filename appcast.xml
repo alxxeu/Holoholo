@@ -3,6 +3,15 @@
     <channel>
         <title>Holoholo</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Mon, 30 Nov 2026 00:42:23 +0400</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.2-beta/holoholo.dmg" length="162267834" type="application/octet-stream" sparkle:edSignature="K400OgSSf7W/qAxJIrqOxH3J5g9oN6+BjLOKV/waf5TmSJ7njfJQ0Bh8dgOSLe+eAWM9dQVH7+HWm7bBoK+9BA=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Sat, 21 Nov 2026 21:58:50 +0400</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.0-beta/holoholo.dmg" length="155439480" type="application/octet-stream" sparkle:edSignature="Hn+OwYp1LhET7sGcagRfiG+MOP90SoR5BNeVwV8z9r4+vULvE6Un1zYDDBTv5ZwTfM85rUbsWJcaO7KXeXVYAw=="/>
-        </item>
-        <item>
-            <title>0.1.14</title>
-            <pubDate>Thu, 19 Nov 2026 18:34:35 +0400</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.1.14-alpha/holoholo.dmg" length="153734543" type="application/octet-stream" sparkle:edSignature="Lig2Vs/vRCzJxdrif0sRuvrGYVd6TPx31uXhuI/ff8evqU3zL7MNftTF1pv7TRx/26Q1Bh4Mvpg2pBxqMPOyCQ=="/>
         </item>
     </channel>
 </rss>
