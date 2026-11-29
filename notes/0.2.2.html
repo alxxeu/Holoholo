@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in 0.2.2 — Holoholo</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6e6e73;
+    --accent: #2a3b77;
+    --border: #e5e5ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --fg: #f2f2f7;
+      --muted: #9a9aa0;
+      --accent: #8fa2e8;
+      --border: #3a3a3c;
+    }
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 40px; }
+  h2 { font-size: 1.05rem; margin-top: 32px; margin-bottom: 8px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+  footer { color: var(--muted); font-size: 0.85rem; }
+  .earlier { list-style: none; padding-left: 0; }
+  .earlier li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+  <h1>What's new</h1>
+  <p class="meta">Holoholo for macOS · Version 0.2.2 beta · November 30, 2026</p>
+  <h2>🔒 Security</h2>
+  <ul>
+    <li>The browser engine is updated to Chromium 158 with the latest security fixes.</li>
+    <li>Safe Browsing now also checks pages embedded in other pages, and files you save with Save Link As… or Save Image As…. Warnings about dangerous downloads are clearer.</li>
+  </ul>
+  <h2>✨ New</h2>
+  <ul>
+    <li>Screen sharing: pick the window or display to share in the standard macOS picker.</li>
+    <li>Back on a tab you opened from a link closes it and returns you to the page you came from: swipe, ⌘[ or the back button.</li>
+    <li>Hard Reload (⇧⌘R) in the Navigate menu.</li>
+  </ul>
+  <h2>💫 Improved</h2>
+  <ul>
+    <li>Select several pinned tabs with ⌘-click or ⇧-click to put them in a folder or unpin them together.</li>
+    <li>New Folder in the right-click menu of the divider and the New Tab row.</li>
+    <li>Page animations run at up to 120 frames per second on ProMotion displays.</li>
+    <li>Importing Spaces keeps your own Tweaks unless you choose to replace them. Exporting Spaces can include your Tweaks.</li>
+    <li>Companions: the access request warns when the app is a script runner (such as node or python) and reminds you that sign-ins are shared by all Spaces. Only companions with access to all Spaces can change Tweaks.</li>
+  </ul>
+  <h2>🛠 Fixed</h2>
+  <ul>
+    <li>Back to tab in Picture in Picture now switches to the tab.</li>
+    <li>Holoholo could quit when you allowed camera or microphone access.</li>
+    <li>When a device was unplugged in the Connect window, Connect could pick a different device.</li>
+    <li>Pull to reload no longer starts over embedded frames or pages that scroll on their own.</li>
+    <li>Editing the address with the sidebar peeked keeps the sidebar open.</li>
+  </ul>
+  <h2>Earlier versions</h2>
+  <ul class="earlier">
+    <li><a href="0.2.1.html">0.2.1</a></li>
+    <li><a href="0.2.0.html">0.2.0</a></li>
+    <li><a href="0.1.14.html">0.1.14</a></li>
+    <li><a href="0.1.13.html">0.1.13</a></li>
+    <li><a href="0.1.12.html">0.1.12</a></li>
+    <li><a href="0.1.11.html">0.1.11</a></li>
+    <li><a href="0.1.10.html">0.1.10</a></li>
+  </ul>
+  <hr>
+  <footer>Holoholo — a browser for macOS.</footer>
+</body>
+</html>
