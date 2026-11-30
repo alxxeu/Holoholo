@@ -34,7 +34,6 @@ Download `holoholo.dmg` from the latest release, open it and drag Holoholo to Ap
 - Protected media (Widevine) plays without a VMP signature, so Spotify, Netflix and other services that require it do not play
 - Safe Browsing warns about known phishing and malware sites; downloaded files are not scanned
 - Extensions do not run in Private Space
-- The Back to tab button in Picture in Picture doesn't work yet
 
 ## Problems and questions
 - Bugs and ideas: open an [issue](../../issues)
