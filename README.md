@@ -34,6 +34,7 @@ Download `holoholo.dmg` from the latest release, open it and drag Holoholo to Ap
 - Protected media (Widevine) plays without a VMP signature, so Spotify, Netflix and other services that require it do not play
 - Safe Browsing warns about known phishing and malware sites; downloaded files are not scanned
 - Extensions do not run in Private Space
+- Safety copies of your profile, with cookies and site data, stay on your Mac even after you delete that data in Holoholo (see [Privacy](PRIVACY.md))
 
 ## Problems and questions
 - Bugs and ideas: open an [issue](../../issues)

@@ -2,6 +2,8 @@
 
 Holoholo stores your tabs, Spaces, pins, favorites, downloads list, closed-tab archive and per-site settings on your Mac, in `~/Library/Application Support/Browser`, together with the Chromium profile data (cookies, cache, extensions, site storage).
 
+Safety copies also stay on your Mac and contain cookies, saved data of websites and extensions, including data you later delete in Holoholo: a full copy made before each new version opens for the first time (`~/Library/Application Support/Browser-UpdateBackups`, the last two) and smaller snapshots of extensions, cookies and settings (`~/Library/Application Support/Browser-Snapshots`, the last three). They are not sent anywhere; you can delete these folders when Holoholo is closed.
+
 Holoholo has no accounts and no analytics, has no server of its own, and does not send your browsing history anywhere.
 
 As with any Chromium-based browser, some requests go to third parties:
