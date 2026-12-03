@@ -25,6 +25,9 @@ Download `holoholo.dmg` from the latest release, open it and drag Holoholo to Ap
 - **Private Space** is a locked space for private browsing, opened with Touch ID. Its tabs are stored encrypted, cookies and site data last only until you quit.
 - **Tweaks** change how a site looks: hide elements, pick a font, narrow the page or add your own CSS.
 - **Chrome extensions** live in the sidebar too: pin the ones you use, the rest sit in one tidy grid.
+- **Downloads** sit one swipe left of your first Space (or press ⇧⌘J): search them, follow progress or cancel, open a file or show it in Finder. Download addresses are checked against Safe Browsing lists, and a risky one asks you to keep or discard it.
+- **Keyboard shortcuts** can be changed in Settings → Controls and restored to defaults; a few, such as ⌃Tab and ⌘1–⌘9, are fixed.
+- **Picture in Picture** keeps a playing video going in a small window when you leave its tab and brings it back when you return. It is on by default and can be turned off in Settings → Browsing.
 - **Import** your bookmarks, open tabs and extensions from Chrome, Brave, Edge, Vivaldi, Opera, Chromium, Dia and Firefox; Spaces, pinned tabs and favorites from Arc; bookmarks from Safari.
 - **Companions** let tools like Claude Code, Claude Desktop or Cursor look at your tabs and act in them. Off by default; every companion asks first and you choose which Spaces it can reach.
 
