@@ -3,6 +3,15 @@
     <channel>
         <title>Holoholo</title>
         <item>
+            <title>0.2.6</title>
+            <pubDate>Mon, 07 Dec 2026 16:24:37 +0400</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.6-beta/holoholo.dmg" length="162507199" type="application/octet-stream" sparkle:edSignature="MrmSl9JwkRCHXX6rbqlKrJaa8SRPP440M63udsorFK0RuYm0l6xX4dIJ+u356S+YF1CvP1wYvL3uPVl+FHhjBw=="/>
+        </item>
+        <item>
             <title>0.2.5</title>
             <pubDate>Tue, 01 Dec 2026 20:09:45 +0400</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.4-beta/holoholo.dmg" length="162349075" type="application/octet-stream" sparkle:edSignature="hw1alL70uXmWqER+3ByJrH17Tg86UivjQE26g0+TEThxUrqzzJ+RR1o8OBE9rDVRZR77/NQi1y9L8BFTEdDiBg=="/>
-        </item>
-        <item>
-            <title>0.2.1</title>
-            <pubDate>Sat, 21 Nov 2026 21:58:50 +0400</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.1-beta/holoholo.dmg" length="155457916" type="application/octet-stream" sparkle:edSignature="60nhM42tMRmbdRID5LDvsWuNt4hGJ6Rh0Vfrrdo/Kd+ykPCsorouphHQ2z6TyGaXNS3lfZ7G6K6mfvjyiJmZBQ=="/>
         </item>
     </channel>
 </rss>
