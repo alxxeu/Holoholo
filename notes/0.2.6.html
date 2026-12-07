@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in 0.2.6 — Holoholo</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6e6e73;
+    --accent: #2a3b77;
+    --border: #e5e5ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --fg: #f2f2f7;
+      --muted: #9a9aa0;
+      --accent: #8fa2e8;
+      --border: #3a3a3c;
+    }
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 40px; }
+  h2 { font-size: 1.05rem; margin-top: 32px; margin-bottom: 8px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+  footer { color: var(--muted); font-size: 0.85rem; }
+  .earlier { list-style: none; padding-left: 0; }
+  .earlier li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+  <h1>What's new</h1>
+  <p class="meta">Holoholo for macOS · Version 0.2.6 beta · December 7, 2026</p>
+  <h2>💫 Improved</h2>
+  <ul>
+    <li>Swiping between Spaces responds faster: noticeable input delays are about 40% rarer.</li>
+    <li>Hiding and showing the sidebar (⌘S) stutters half as often.</li>
+    <li>When you resize the window or hide the sidebar, the page keeps up: no empty area under it.</li>
+    <li>Tabs opened in the background don't draw or use graphics memory until you open them.</li>
+    <li>When your Mac runs low on memory, Holoholo unloads background tabs, oldest first.</li>
+    <li>Picture in Picture opens automatically only for videos with sound: muted ads and looping banners stay on the page.</li>
+    <li>Folder names take the folder's color.</li>
+    <li>Peek windows show notifications too, such as New Tab Created.</li>
+    <li>Chromium is updated to 158.0.8127.108 with the latest security fixes.</li>
+  </ul>
+  <h2>🛠 Fixed</h2>
+  <ul>
+    <li>⌘← and ⌘→ in a text field move the cursor instead of going back or forward.</li>
+    <li>Tabs closed with Clear kept running in the background until you quit.</li>
+  </ul>
+  <h2>Earlier versions</h2>
+  <ul class="earlier">
+    <li><a href="0.2.5.html">0.2.5</a></li>
+    <li><a href="0.2.4.html">0.2.4</a></li>
+    <li><a href="0.2.1.html">0.2.1</a></li>
+    <li><a href="0.2.0.html">0.2.0</a></li>
+    <li><a href="0.1.14.html">0.1.14</a></li>
+    <li><a href="0.1.13.html">0.1.13</a></li>
+    <li><a href="0.1.12.html">0.1.12</a></li>
+    <li><a href="0.1.11.html">0.1.11</a></li>
+    <li><a href="0.1.10.html">0.1.10</a></li>
+  </ul>
+  <hr>
+  <footer>Holoholo — a browser for macOS.</footer>
+</body>
+</html>
