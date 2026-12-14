@@ -3,6 +3,15 @@
     <channel>
         <title>Holoholo</title>
         <item>
+            <title>0.2.7</title>
+            <pubDate>Mon, 14 Dec 2026 22:29:25 +0400</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.7-beta/holoholo.dmg" length="162611186" type="application/octet-stream" sparkle:edSignature="Ztq/JmdGcYFNnG15UW113JmLu28di9xqWukXuB5vYsJgX2x5ZT3dK5/hGOdLGcLj5FeTp7Vwl9zX9CcAPEEyBA=="/>
+        </item>
+        <item>
             <title>0.2.6</title>
             <pubDate>Mon, 07 Dec 2026 16:24:37 +0400</pubDate>
             <sparkle:version>21</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.5-beta/holoholo.dmg" length="162432742" type="application/octet-stream" sparkle:edSignature="mqY/n1FooX4RRx3m/gXXNQqUBSK8sPM18ovyNSLGgIPh7dkEKAF/JVhFGERZ9h1bLI/PTWFMy7GLxlmNTJmkCA=="/>
-        </item>
-        <item>
-            <title>0.2.4</title>
-            <pubDate>Mon, 30 Nov 2026 15:33:18 +0400</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/alxxeu/Holoholo/releases/download/v0.2.4-beta/holoholo.dmg" length="162349075" type="application/octet-stream" sparkle:edSignature="hw1alL70uXmWqER+3ByJrH17Tg86UivjQE26g0+TEThxUrqzzJ+RR1o8OBE9rDVRZR77/NQi1y9L8BFTEdDiBg=="/>
         </item>
     </channel>
 </rss>
